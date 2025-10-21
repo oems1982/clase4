@@ -1,0 +1,55 @@
+/*estilos_base*/
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #F2F2F2;
+    color: #590202;
+    text-align: center;
+}
+
+.contenedor{
+    padding: 20px;
+    margin: 20px;
+}
+
+h1{
+    font-size: 2rem;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* usar media querie donde cambien los estilos */
+/* con ancho minimo de 768px */
+
+@media screen and (min-width: 768px) {
+    body{
+        background-color: blue;
+        color: white;
+    }
+
+    h1{
+        font-size: 3rem;
+    }
+
+    .logo2{ 
+        display: none; 
+    } 
+}
+                                
+@media screen and (min-width: 1024px) {
+    body{
+        background-color: red;
+        color: black;
+    }
+
+    h1{
+        font-size: 4rem;
+    }
+
+    .logo1{
+        display: none;
+    }
+}

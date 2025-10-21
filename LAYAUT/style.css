@@ -1,0 +1,45 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: azure;
+    color: black;
+}
+/* asignamos mismo atributos a 2 clases */
+.page-header,.page-footer{
+    background-color: blue;
+    color: aliceblue;
+    text-align: center;
+    padding: 1rem;
+}
+
+.wrapper{
+    padding: 1rem;
+
+}
+
+.contenido-principal,.sidebar{
+    background-color: aquamarine;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+h2,h3{
+    margin-top: 10px;
+}
+/* media queries */
+@media screen and (min-width:768px) {
+    .wrapper{
+        display: flex;
+        gap: 1rem;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    .contenido-principal{
+        flex: 2;
+        margin-bottom: 8px;
+    }
+    .sidebar{
+        flex: 1;
+    }    
+}
